@@ -1,0 +1,9 @@
+/bin/
+*.class
+.settings/
+.classpath
+/target/
+/build/
+*.log
+.DS_Store
+Thumbs.db
